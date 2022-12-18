@@ -16,6 +16,8 @@
 ![image](https://user-images.githubusercontent.com/35909740/208290899-f7c05b03-6ff0-4198-92a9-06086d2ff20f.png)
 ## 글 등록후 DB에서 목록 추출
 ![image](https://user-images.githubusercontent.com/35909740/208290924-cd9590cc-f920-40cc-bd83-afa4331bed6b.png)
+## 수정 및 삭제
+![image](https://user-images.githubusercontent.com/35909740/208290980-6779b9e2-92ee-4e71-8a85-45c0ccca4b4e.png)
 
 
 
